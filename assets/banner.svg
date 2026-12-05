@@ -7,7 +7,7 @@
     .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     .edge { fill: none; stroke: #2b313a; stroke-width: 1.5; }
     .pulse {
-      fill: none; stroke: #f2b84b; stroke-width: 2; stroke-linecap: round;
+      fill: none; stroke: #2F80FF; stroke-width: 2; stroke-linecap: round;
       stroke-dasharray: 8 200; stroke-dashoffset: 8;
       animation: travel 3.2s linear infinite;
     }
@@ -17,7 +17,7 @@
     .d3 { animation-delay: 1.6s; }
     .d4 { animation-delay: 2.4s; }
     .pill { fill: #12161c; stroke: #2b313a; stroke-width: 1.5; }
-    .hub { stroke: #f2b84b; }
+    .hub { stroke: #2F80FF; }
     .label { fill: #9aa4b2; font-size: 15px; text-anchor: middle; dominant-baseline: central; }
     .label.hub-label { fill: #f0f3f6; stroke: none; }
     @keyframes travel { from { stroke-dashoffset: 8; } to { stroke-dashoffset: -100; } }
@@ -41,7 +41,7 @@
     <rect width="960" height="300" fill="url(#dots)" mask="url(#fade-mask)"/>
 
     <!-- Identity -->
-    <text class="mono" x="56" y="96" font-size="13" letter-spacing="2.4" fill="#f2b84b">CASABLANCA · MOROCCO</text>
+    <text class="mono" x="56" y="96" font-size="13" letter-spacing="2.4" fill="#2F80FF">CASABLANCA · MOROCCO</text>
     <text class="sans" x="54" y="160" font-size="56" font-weight="700" letter-spacing="-1.2" fill="#f0f3f6">Makram Abid</text>
     <text class="mono" x="56" y="200" font-size="20" fill="#c4ccd6">Full-stack &amp; Odoo developer</text>
     <text class="sans" x="56" y="234" font-size="15" fill="#7d8794">ERP systems, web apps, and LLM agents</text>
